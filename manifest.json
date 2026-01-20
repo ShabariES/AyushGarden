@@ -1,0 +1,18 @@
+{
+    "name": "AYUSH Virtual Herbal Garden",
+    "short_name": "AYUSH Garden",
+    "description": "Explore the traditional wisdom of AYUSH medicinal plants in a digital sanctuary.",
+    "start_url": "index.html",
+    "display": "standalone",
+    "background_color": "#fdfdfb",
+    "theme_color": "#2d5a27",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "./icon.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}
